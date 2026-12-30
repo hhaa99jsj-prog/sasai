@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170b18">
+<title>إلى رنو ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap');
+*{box-sizing:border-box}
+:root{--pink:#ff78a8;--deep:#170b18;--cream:#fff0f5}
+body{margin:0;background:radial-gradient(circle at 50% 30%,#48203d 0,#170b18 65%);color:var(--cream);font-family:Cairo, sans-serif;min-height:100vh;overflow-x:hidden}
+.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+#intro{position:fixed;inset:0;z-index:10;background:radial-gradient(circle,#582744,#170b18 70%);transition:opacity .9s,transform .9s}
+.intro-inner{max-width:440px}
+.small-heart{font-size:58px;animation:pulse 1.3s infinite}
+h1{font-size:clamp(27px,7vw,42px);margin:12px 0;color:#ffd4e4}
+button{border:0;background:linear-gradient(135deg,#ff9cbd,#e83e80);color:white;font:700 19px Cairo;padding:14px 34px;border-radius:50px;box-shadow:0 8px 30px #ff5a9b55;cursor:pointer}
+button:active{transform:scale(.97)}
+.hint{color:#eab8cc;font-size:13px;margin-top:14px}
+#main{display:none;min-height:100svh;padding:35px 16px 60px;position:relative}
+.content{width:min(720px,100%);margin:auto;text-align:center;position:relative;z-index:1}
+.eyebrow{color:#ffabc9;letter-spacing:2px;font-size:13px}
+.headline{font-size:clamp(25px,6.7vw,43px);line-height:1.7;color:#ffe2ed;text-shadow:0 0 22px #ff72a8aa;margin:12px auto 20px}
+.photos{display:flex;align-items:center;justify-content:center;gap:13px;margin:20px auto 24px;direction:rtl}
+.photo{width:min(38vw,190px);aspect-ratio:1;border:3px solid #ff9fc0;border-radius:25px;overflow:hidden;background:linear-gradient(145deg,#63324d,#291627);box-shadow:0 0 25px #ff6b9c55;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#ffd2e1;font-size:14px;padding:8px}
+.photo .placeholder b{font-size:35px}
+.between{font-size:26px;color:#ff9abd;animation:pulse 1.5s infinite}
+.rose-wrap{height:310px;display:flex;align-items:center;justify-content:center;position:relative;margin:5px auto 8px}
+.rose{position:relative;width:210px;height:260px;animation:sway 4s ease-in-out infinite;transform-origin:50% 90%}
+.stem{position:absolute;width:7px;height:160px;background:linear-gradient(90deg,#174c2e,#5ca85e);left:102px;top:103px;border-radius:9px;transform:rotate(5deg)}
+.leaf{position:absolute;width:65px;height:30px;background:linear-gradient(135deg,#6ebc6d,#174b2e);border-radius:100% 0 100% 0;top:175px;left:45px;transform:rotate(18deg)}
+.leaf.two{left:105px;top:205px;transform:scaleX(-1) rotate(18deg)}
+.bloom{position:absolute;left:50%;top:55px;width:170px;height:155px;transform:translateX(-50%);filter:drop-shadow(0 8px 15px #e72f7155)}
+.petal{position:absolute;width:85px;height:110px;left:42px;top:15px;border-radius:55% 55% 45% 45%;transform-origin:50% 85%;background:radial-gradient(ellipse at 50% 75%,#a90e4c 0,#ec3d7c 48%,#ff9abb 100%);box-shadow:inset 0 4px 12px #ffd1df88}
+.petal:nth-child(1){transform:rotate(0deg) translateY(-19px)}
+.petal:nth-child(2){transform:rotate(60deg) translateY(-19px)}
+.petal:nth-child(3){transform:rotate(120deg) translateY(-19px)}
+.petal:nth-child(4){transform:rotate(180deg) translateY(-19px)}
+.petal:nth-child(5){transform:rotate(240deg) translateY(-19px)}
+.petal:nth-child(6){transform:rotate(300deg) translateY(-19px)}
+.center{position:absolute;left:61px;top:57px;width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb4cb,#d8175d 70%);box-shadow:0 0 12px #ffb2ca}
+.poem{font-family:Amiri,serif;font-size:clamp(22px,5.5vw,30px);line-height:2.05;color:#ffe0eb;background:#ffffff0b;border:1px solid #ff9cbd44;border-radius:25px;padding:22px 16px;margin:20px auto;box-shadow:0 12px 40px #0002}
+.poem p{margin:0 0 9px}
+.poem .last{color:#ffacc9;margin-top:12px}
+.signature{font-size:19px;color:#ffabc9;margin:22px 0}
+.heart{position:fixed;bottom:-30px;color:#ff7eaa;opacity:.65;pointer-events:none;animation:floatUp linear forwards;z-index:0}
+@keyframes pulse{50%{transform:scale(1.12)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@media(max-width:420px){.rose-wrap{height:275px;transform:scale(.9)}.photos{gap:8px}.photo{border-radius:19px}.poem{padding:18px 12px}}
+</style>
+</head>
+<body>
+<section id="intro" class="screen">
+ <div class="intro-inner">
+  <div class="small-heart">❤️</div>
+  <h1>فيه حاجة حلوة مستنياكي يا رنو</h1>
+  <p>افتحي المفاجأة… معمولالك من القلب</p>
+  <button id="openBtn">اضغطي هنا ❤️</button>
+  <div class="hint">كل كلمة هنا ليكي إنتِ وبس</div>
+ </div>
+</section>
+<main id="main">
+ <div class="content">
+  <div class="eyebrow">إلى صاحبة أجمل عيون 🌷</div>
+  <h2 class="headline">أحبك يا أجمل رنو شفتها في حياتي ❤️</h2>
+  <div class="photos">
+   <div class="photo">
+    <img src="her.jpg" alt="صورتها" onerror="this.style.display='none'">
+    <div class="placeholder"><b>🌸</b>حطي صورتها هنا<br><small>her.jpg</small></div>
+   </div>
+   <div class="between">♡</div>
+   <div class="photo">
+    <img src="me.jpg" alt="صورتي" onerror="this.style.display='none'">
+    <div class="placeholder"><b>❤️</b>حط صورتك هنا<br><small>me.jpg</small></div>
+   </div>
+  </div>
+  <div class="rose-wrap" aria-label="وردة حب وردية">
+   <div class="rose">
+    <div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
+    <div class="bloom">
+     <i class="petal"></i><i class="petal"></i><i class="petal"></i>
+     <i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="center"></i>
+    </div>
+   </div>
+  </div>
+  <div class="poem">
+   <p>لو مال قلبي عن هواك نزعته<br>و شريت قلبا في هواك يذوب</p>
+   <p>آيات حبك في فؤادي أحكمت<br>من قال أني عن هواك أتوب.....</p>
+   <p class="last">فلو أني طُعنت بالفِ رمُحٍ ،نجوتُ،<br>ومتُ مِن شوقي إليكَ</p>
+  </div>
+  <div class="signature">بحبك يا رنو… النهارده وبكرة وكل يوم ❤️</div>
+ </div>
+</main>
+<script>
+const intro=document.getElementById('intro'), main=document.getElementById('main');
+document.getElementById('openBtn').addEventListener('click',()=>{
+ intro.style.opacity='0';intro.style.transform='scale(1.06)';
+ setTimeout(()=>{intro.style.display='none';main.style.display='block';window.scrollTo(0,0);},850);
+ setInterval(()=>{
+  const h=document.createElement('span');h.className='heart';h.textContent=['♥','♡','🌸'][Math.floor(Math.random()*3)];
+  h.style.left=Math.random()*100+'vw';h.style.fontSize=(15+Math.random()*22)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(h);setTimeout(()=>h.remove(),10500);
+ },550);
+});
+</script>
+</body>
+</html>
